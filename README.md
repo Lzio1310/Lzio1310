@@ -44,12 +44,6 @@ First-person psychological horror game inspired by The Exit 8
 
 ---
 
-### 🔹 Match-3 Puzzle Game
-- Grid-based gameplay system  
-- Match detection and tile logic  
-- Clean code architecture  
-
----
 
 ## 📊 What I'm Working On
 - Improving game architecture and system design  
